@@ -1,0 +1,6 @@
+{
+  "name": "CyberSnake",
+  "description": "A high-performance Snake game with Retro and Modern graphics, featuring real-time multiplayer support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
